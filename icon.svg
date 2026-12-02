@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Composer tags">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#247bbf"/>
+  <path d="M18 17.5h13.2l11.6 11.6a3 3 0 0 1 0 4.24l-8.96 8.96a3 3 0 0 1-4.24 0L18 30.7V17.5z"
+        fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="25.5" cy="25" r="2.6" fill="#ffffff"/>
+  <path d="M33 38.5h11M33 44h8" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+</svg>

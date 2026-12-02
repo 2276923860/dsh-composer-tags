@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Composer tags (requirement / bug / design)",
+    "description": "Adds a tag dropdown above the composer on a new session, and on the composer toolbar once the session has messages. Picking 需求, BUG, or 设计 prefixes the draft with 需求：/ BUG：/ 仅设计： and numbers each line, continuing the numbering on every new line. Nothing is selected by default.",
+    "detail": "docs/DETAIL.md"
+  }
+}

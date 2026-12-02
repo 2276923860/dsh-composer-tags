@@ -1,0 +1,32 @@
+{
+  "name": "dsh-composer-tags",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A composer tag selector (需求 / BUG / 设计) that prefixes the message and numbers its lines.",
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "composer", "tag"],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  },
+  "license": "MIT"
+}

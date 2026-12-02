@@ -1,0 +1,3 @@
+- insert:
+    - id: composer-tags
+      name: 'dsh-composer-tags'
